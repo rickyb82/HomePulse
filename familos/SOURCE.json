@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/rickyb82/FamilOS",
   "branch": "codex/allenamento",
-  "revision": "f5d1e484801eaf4ab293412192f01164bb8afa80",
+  "revision": "888216e4135a9b198420b658ae17fbaf16820f20",
   "files": [
     {
       "path": "android/HomePulse/.gitignore",
@@ -196,7 +196,7 @@
     {
       "path": "familos/backend/app/services/homepulse/processing.py",
       "source_path": "backend/app/services/homepulse/processing.py",
-      "sha256": "416b8e51e02ce94df94e0830871d5b34a1ea7bdd23baf9fe86d67a13712e2969"
+      "sha256": "c3455dad8aadbfb60860a1398c4f8368e4db641c1c8671bcad1597420cfbdb64"
     },
     {
       "path": "familos/backend/app/services/homepulse/protocol.py",
@@ -231,7 +231,7 @@
     {
       "path": "familos/backend/app/services/homepulse/store.py",
       "source_path": "backend/app/services/homepulse/store.py",
-      "sha256": "f237917a1ccc6d6541beeacdd869f901181ddcfa6dded9120f28f3f882175057"
+      "sha256": "54a4fe65bfd4da0587b0db3d0c30bf8e15f7279670ea5ad267d60aece998a6d9"
     },
     {
       "path": "familos/backend/app/services/homepulse/temperature.py",
@@ -289,6 +289,11 @@
       "sha256": "5da9c696f364da632986cf1d174fe61e526cd0253aa23340539d0ab49c745ed0"
     },
     {
+      "path": "familos/backend/tests/test_wellness_ordinary_hr.py",
+      "source_path": "backend/tests/test_wellness_ordinary_hr.py",
+      "sha256": "969447fe1a6f3a60e4c5892b85eed90cf370db72f808033381a133fbc81781f3"
+    },
+    {
       "path": "familos/backend/tests/test_wellness_processing.py",
       "source_path": "backend/tests/test_wellness_processing.py",
       "sha256": "36c813b23de681a8d604f6132e0b56b981c3afbfe16fbc8b271e8f039227d1f4"
@@ -336,7 +341,7 @@
     {
       "path": "familos/docs/HOME-PULSE-ALIMENTAZIONE.md",
       "source_path": "docs/HOME-PULSE-ALIMENTAZIONE.md",
-      "sha256": "3ffed75edf0ddfc469d1c8241a833c1b018e34afd045ec1941c6bf2052286bfc"
+      "sha256": "da19dd776857e90daa6619ec0582fc2215513da47224dfa83fe466ea33fe22cb"
     },
     {
       "path": "familos/extras/homepulse-core/.dockerignore",
@@ -399,9 +404,19 @@
       "sha256": "df17304071cab238340bc36ab6c0adf481a0e7848edd3b51b42b9aa34d46286f"
     },
     {
+      "path": "familos/extras/homepulse-core/synthetic_ordinary_hr.json",
+      "source_path": "extras/homepulse-core/synthetic_ordinary_hr.json",
+      "sha256": "7e4f3587d5161caa0fd77a7d6cf983018414f48e297c4c8b9f7e459226973cdf"
+    },
+    {
       "path": "familos/extras/homepulse-core/test_orbita_install.py",
       "source_path": "extras/homepulse-core/test_orbita_install.py",
       "sha256": "4db02f2d05c08f360cbb6f228b7d82cab7cbbc697d213214a50d8251297f2879"
+    },
+    {
+      "path": "familos/extras/homepulse-core/test_ordinary_hr.py",
+      "source_path": "extras/homepulse-core/test_ordinary_hr.py",
+      "sha256": "a0eb0d517cbee0e326d643bd5cdc49655e82ed0e31cff8d4b9296c84b9d7f768"
     },
     {
       "path": "familos/extras/homepulse-core/test_probe.py",
@@ -411,12 +426,12 @@
     {
       "path": "familos/extras/homepulse-core/test_service.py",
       "source_path": "extras/homepulse-core/test_service.py",
-      "sha256": "6f6d4e9218d25def1945406dd9144ff45b481bf89eb300894bfa9b090ab9126f"
+      "sha256": "53c0885ba076253f189af3c99d4fe2aef1d7a428913f6fc5f0ef805ae241123a"
     },
     {
       "path": "familos/extras/homepulse-core/worker.py",
       "source_path": "extras/homepulse-core/worker.py",
-      "sha256": "671e88f2d562739fa087481da064dbcbfca128175d1335f1c56cdcd092c39c52"
+      "sha256": "577b01b17da3d29974b085fb46296c3404c8b8044bfed177a6a2448879f40b4a"
     },
     {
       "path": "familos/extras/updater/orbita_support/wellness.py",
@@ -451,7 +466,7 @@
     {
       "path": "familos/frontend/src/pages/Wellness.tsx",
       "source_path": "frontend/src/pages/Wellness.tsx",
-      "sha256": "9af93cc51b8da5bf1d9be9127904d3a8c837532a5ca83930b6bca71917d4ec73"
+      "sha256": "5b858cdf0c0feb80c98a7426c7c03ee11783cf55d0f05bbc5f3deecc3ae45224"
     },
     {
       "path": "familos/frontend/src/pages/WellnessCharts.tsx",
@@ -481,7 +496,7 @@
     {
       "path": "familos/frontend/tests/wellness-page.test.tsx",
       "source_path": "frontend/tests/wellness-page.test.tsx",
-      "sha256": "8ce3e427bb896f94a52d72566f2c9c34a8231a683ea2d425e934a7295590c484"
+      "sha256": "02062338e9864a325e6d0b65d64258cbc39ee70da722a9fb65069048652fc3d3"
     },
     {
       "path": "familos/frontend/tests/wellness-performance.test.tsx",
@@ -516,7 +531,7 @@
     {
       "path": "ios/HomePulse/HomePulse/AppModel.swift",
       "source_path": "ios/HomePulse/HomePulse/AppModel.swift",
-      "sha256": "b2b333df5777fc61bf774585b93fc98b02194d05d7c4d7d15794b891deba6565"
+      "sha256": "5bfce1927e26007ab0a45e18249289b52d0251e6867afc5381bb7711ec6af76c"
     },
     {
       "path": "ios/HomePulse/HomePulse/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -561,12 +576,12 @@
     {
       "path": "ios/HomePulse/HomePulse/Info.plist",
       "source_path": "ios/HomePulse/HomePulse/Info.plist",
-      "sha256": "8d93424bab5c8e7d027a9570f37b0236c07770de78203bd9b4b13735ba0f6c49"
+      "sha256": "ae7c0ddb0694cab075ebaa16d6e9155f1d337c1a4a415b3d30dfe4629babec85"
     },
     {
       "path": "ios/HomePulse/HomePulse/Models.swift",
       "source_path": "ios/HomePulse/HomePulse/Models.swift",
-      "sha256": "6fd39848ac1bf67e0d3ce3907a2691caa3cdd1de98d1dc1f62522d2cd21ba1cc"
+      "sha256": "af0d3fb1a139a298be50b4781361a79ee8c5dfa1bc9e524077fc5f191ff9cf53"
     },
     {
       "path": "ios/HomePulse/HomePulse/OuraProtocol.swift",
@@ -606,7 +621,7 @@
     {
       "path": "ios/HomePulse/HomePulse/Views.swift",
       "source_path": "ios/HomePulse/HomePulse/Views.swift",
-      "sha256": "62fda000a6b65115d4f03fed9f7d6d49ed2651df83720e99fee644f5f5076bc7"
+      "sha256": "be507886a6a1309d4455d36182fe0d1aca323d7a9cf99663ece72d6f5ee7cd18"
     },
     {
       "path": "ios/HomePulse/HomePulse/WellnessAPI.swift",
@@ -621,7 +636,7 @@
     {
       "path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
       "source_path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
-      "sha256": "a0937aa7d555d41a8e20b9511a3565085eb06773851efd98be22da4f438c0de8"
+      "sha256": "23868f79b0be0f1051937dacc267ce109b28317eb6d405234762cef30a1e2ddf"
     },
     {
       "path": "ios/HomePulse/HomePulseUITests/HomePulseUITests.swift",
