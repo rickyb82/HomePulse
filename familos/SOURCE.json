@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/rickyb82/FamilOS",
   "branch": "codex/allenamento",
-  "revision": "77c096b577d323a9e02a3fc7c79f9002b36d6df1",
+  "revision": "f5d1e484801eaf4ab293412192f01164bb8afa80",
   "files": [
     {
       "path": "android/HomePulse/.gitignore",
@@ -121,7 +121,7 @@
     {
       "path": "familos/backend/app/api/wellness.py",
       "source_path": "backend/app/api/wellness.py",
-      "sha256": "2a3dd053abb1b98d099c25a110febf63f4105eca56b9af0c1c80029d0fb19e23"
+      "sha256": "6ed3c25a3c0dab1474c99d1f42e8a5c7eec77edd0c9d09726439e059e9643a35"
     },
     {
       "path": "familos/backend/app/api/wellness_module.py",
@@ -131,17 +131,17 @@
     {
       "path": "familos/backend/app/policy/permissions.py",
       "source_path": "backend/app/policy/permissions.py",
-      "sha256": "e0beae39dceff864af594afa07fc297219c39cfeac5770b016bfb09c690c8093"
+      "sha256": "28271ae93a40b11f256518db20b332acd724193296523ebe2319c251713677c6"
     },
     {
       "path": "familos/backend/app/services/apps.py",
       "source_path": "backend/app/services/apps.py",
-      "sha256": "539a5ad86b2a7aded3afa3802a27954c6dee06e6cc90a7a870d9a764b6c1a62e"
+      "sha256": "496b6679dd375e8523f20cdbfbc145e926dd4f711bca0e782e82681a45ebf181"
     },
     {
       "path": "familos/backend/app/services/chat_service.py",
       "source_path": "backend/app/services/chat_service.py",
-      "sha256": "8d22e2bda32fe2480868dcf7149a6f7dacfd1ed3e7ec3cf06cd9b00eca87e3d2"
+      "sha256": "cdd18f7f323ca2595b65f25c10eaeb60ca1fa98982bf19d1c18ae041d40e78a7"
     },
     {
       "path": "familos/backend/app/services/homepulse/__init__.py",
@@ -189,6 +189,11 @@
       "sha256": "8fe7b1dd89e37d16c47fe6eb60e863e66f2baf372f002fa91055e8c03b06c98d"
     },
     {
+      "path": "familos/backend/app/services/homepulse/nutrition.py",
+      "source_path": "backend/app/services/homepulse/nutrition.py",
+      "sha256": "ce43e9513aa4d26c61238f4d77343aa2356994cea116fb09cf7ecc5728fb377b"
+    },
+    {
       "path": "familos/backend/app/services/homepulse/processing.py",
       "source_path": "backend/app/services/homepulse/processing.py",
       "sha256": "416b8e51e02ce94df94e0830871d5b34a1ea7bdd23baf9fe86d67a13712e2969"
@@ -216,7 +221,7 @@
     {
       "path": "familos/backend/app/services/homepulse/sleep.py",
       "source_path": "backend/app/services/homepulse/sleep.py",
-      "sha256": "9a83df58b03938206ef7a6067465bc92193f2ff001d27b3029a5610753b18bca"
+      "sha256": "ff580e6e8676357f69b700de6413ab0dd838ee95f40dc80dc2d4758eb7285e83"
     },
     {
       "path": "familos/backend/app/services/homepulse/spo2.py",
@@ -226,7 +231,7 @@
     {
       "path": "familos/backend/app/services/homepulse/store.py",
       "source_path": "backend/app/services/homepulse/store.py",
-      "sha256": "18af6983a573c9597edc6b036727f3e50c0d17ecfd9dda926e0df8ae295f9a44"
+      "sha256": "f237917a1ccc6d6541beeacdd869f901181ddcfa6dded9120f28f3f882175057"
     },
     {
       "path": "familos/backend/app/services/homepulse/temperature.py",
@@ -246,7 +251,7 @@
     {
       "path": "familos/backend/app/tools/wellness_tools.py",
       "source_path": "backend/app/tools/wellness_tools.py",
-      "sha256": "33884c35195e9e01f37ff2692cff220cc29cfa750bcf37015f152a0750c6d939"
+      "sha256": "57a362e8e40ce92a2c455040508436d8cd45157a36753d7dfcf48b2e89ca7b78"
     },
     {
       "path": "familos/backend/tests/test_wellness.py",
@@ -279,6 +284,11 @@
       "sha256": "ec62d729392dbf9eab0f37115d5f463d89d05af089a037c23e1d3000e36f4606"
     },
     {
+      "path": "familos/backend/tests/test_wellness_nutrition.py",
+      "source_path": "backend/tests/test_wellness_nutrition.py",
+      "sha256": "5da9c696f364da632986cf1d174fe61e526cd0253aa23340539d0ab49c745ed0"
+    },
+    {
       "path": "familos/backend/tests/test_wellness_processing.py",
       "source_path": "backend/tests/test_wellness_processing.py",
       "sha256": "36c813b23de681a8d604f6132e0b56b981c3afbfe16fbc8b271e8f039227d1f4"
@@ -304,6 +314,11 @@
       "sha256": "996e4ab1fdbc27565597ca9ba6e8de9975f294100606d67d78c035670eeca867"
     },
     {
+      "path": "familos/backend/tests/test_wellness_sleep_projection.py",
+      "source_path": "backend/tests/test_wellness_sleep_projection.py",
+      "sha256": "d0a93e6e90f4fe496e954f7157e75c6dd20d971ca3f81495b3ff3ad34204d559"
+    },
+    {
       "path": "familos/backend/tests/test_wellness_sleep_tools.py",
       "source_path": "backend/tests/test_wellness_sleep_tools.py",
       "sha256": "0df33ef8e1614699d78f4736094035790c4d155ebcd52d83d8d8f7ae4b30d061"
@@ -317,6 +332,11 @@
       "path": "familos/docs/ALLENAMENTO.md",
       "source_path": "docs/ALLENAMENTO.md",
       "sha256": "c06e498c27dcd01bba9500a34b8c23a40498cfc99c60decfce611c68548b0a98"
+    },
+    {
+      "path": "familos/docs/HOME-PULSE-ALIMENTAZIONE.md",
+      "source_path": "docs/HOME-PULSE-ALIMENTAZIONE.md",
+      "sha256": "3ffed75edf0ddfc469d1c8241a833c1b018e34afd045ec1941c6bf2052286bfc"
     },
     {
       "path": "familos/extras/homepulse-core/.dockerignore",
@@ -409,6 +429,16 @@
       "sha256": "5ee6eb27694039d2a8a9e23ad9cdf991f51911b71469270cb3af820643be7a24"
     },
     {
+      "path": "familos/frontend/src/pages/NutritionPanel.css",
+      "source_path": "frontend/src/pages/NutritionPanel.css",
+      "sha256": "945f4e98615356de754e6ebe3e13ca6bccda445fd86b1f12fcabd0f512a83dcf"
+    },
+    {
+      "path": "familos/frontend/src/pages/NutritionPanel.tsx",
+      "source_path": "frontend/src/pages/NutritionPanel.tsx",
+      "sha256": "fcda3d4c8d5cb2107930c298e0cb563c79610cde3b35d2b11185897d666d7c00"
+    },
+    {
       "path": "familos/frontend/src/pages/SleepPanel.tsx",
       "source_path": "frontend/src/pages/SleepPanel.tsx",
       "sha256": "58f1d924767ea90befc177bc050e88b0be00332e42c5a2195f8eb494a01650b6"
@@ -421,7 +451,7 @@
     {
       "path": "familos/frontend/src/pages/Wellness.tsx",
       "source_path": "frontend/src/pages/Wellness.tsx",
-      "sha256": "b8392be2ec7db773b20fcef5e3383dab8ca4c964a3f95d627bb93c3733f42b82"
+      "sha256": "9af93cc51b8da5bf1d9be9127904d3a8c837532a5ca83930b6bca71917d4ec73"
     },
     {
       "path": "familos/frontend/src/pages/WellnessCharts.tsx",
@@ -442,6 +472,11 @@
       "path": "familos/frontend/tests/wellness-model.test.ts",
       "source_path": "frontend/tests/wellness-model.test.ts",
       "sha256": "98a628c7119b1eb57e139bb6c30e33c4b09fce2bfceab234114122db7bf4abac"
+    },
+    {
+      "path": "familos/frontend/tests/wellness-nutrition.test.tsx",
+      "source_path": "frontend/tests/wellness-nutrition.test.tsx",
+      "sha256": "5cc7886eb137b5d1c214f1961fb9f5906b2f8d6b25b0ae0eaf918fc184b2b351"
     },
     {
       "path": "familos/frontend/tests/wellness-page.test.tsx",
@@ -481,7 +516,7 @@
     {
       "path": "ios/HomePulse/HomePulse/AppModel.swift",
       "source_path": "ios/HomePulse/HomePulse/AppModel.swift",
-      "sha256": "277dac0331d0f955283c3a29b68d6becdbcaea7293868b3c50f6e6360121f2b9"
+      "sha256": "b2b333df5777fc61bf774585b93fc98b02194d05d7c4d7d15794b891deba6565"
     },
     {
       "path": "ios/HomePulse/HomePulse/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -506,7 +541,7 @@
     {
       "path": "ios/HomePulse/HomePulse/EventStore.swift",
       "source_path": "ios/HomePulse/HomePulse/EventStore.swift",
-      "sha256": "8404b1c762a3efec15ee133feffc532e3b44d6dca47835fd42d66614084db626"
+      "sha256": "c4ddad8dd6d54a801570e6ecea877bb44fff0b0b872e58d08dfca7104bdcbe45"
     },
     {
       "path": "ios/HomePulse/HomePulse/GymDetection.swift",
@@ -526,12 +561,12 @@
     {
       "path": "ios/HomePulse/HomePulse/Info.plist",
       "source_path": "ios/HomePulse/HomePulse/Info.plist",
-      "sha256": "56a820a7c54786b3439c38a5659d8a5ff77dc62dcd79daea7ced1b4270e1b797"
+      "sha256": "8d93424bab5c8e7d027a9570f37b0236c07770de78203bd9b4b13735ba0f6c49"
     },
     {
       "path": "ios/HomePulse/HomePulse/Models.swift",
       "source_path": "ios/HomePulse/HomePulse/Models.swift",
-      "sha256": "4c4bbd98c5b0a92fdad64e8d504920f4c220151384708da85f0ae9809a520f45"
+      "sha256": "6fd39848ac1bf67e0d3ce3907a2691caa3cdd1de98d1dc1f62522d2cd21ba1cc"
     },
     {
       "path": "ios/HomePulse/HomePulse/OuraProtocol.swift",
@@ -546,7 +581,7 @@
     {
       "path": "ios/HomePulse/HomePulse/RecordedCardio.swift",
       "source_path": "ios/HomePulse/HomePulse/RecordedCardio.swift",
-      "sha256": "1774bc32dac91a2d42b5a6a41c37e4d6e76b094eb9479fa91c46c136db24a94e"
+      "sha256": "7083f337c00159a02330c35401ab0a2dcb8c92e50959be31ca52270928d6b2fa"
     },
     {
       "path": "ios/HomePulse/HomePulse/RecordedModel.h",
@@ -561,7 +596,7 @@
     {
       "path": "ios/HomePulse/HomePulse/RingBridge.swift",
       "source_path": "ios/HomePulse/HomePulse/RingBridge.swift",
-      "sha256": "3405d74c5d0819028ced0584e90008c4efc6b4518ec8c28592e6bb5ba3333dbd"
+      "sha256": "593af5a667d30f88a1d59bf62e7cc755f3c466584b29dc98bf56068c20e7277d"
     },
     {
       "path": "ios/HomePulse/HomePulse/SessionReconciliation.swift",
@@ -571,12 +606,12 @@
     {
       "path": "ios/HomePulse/HomePulse/Views.swift",
       "source_path": "ios/HomePulse/HomePulse/Views.swift",
-      "sha256": "8fa18efdf3ebfa54e4ce5fdde751cc7825bacbd96c2e243f3bdf0b606bd2a024"
+      "sha256": "62fda000a6b65115d4f03fed9f7d6d49ed2651df83720e99fee644f5f5076bc7"
     },
     {
       "path": "ios/HomePulse/HomePulse/WellnessAPI.swift",
       "source_path": "ios/HomePulse/HomePulse/WellnessAPI.swift",
-      "sha256": "c3726c414b64a632ae7bf6dadd561573697b07ebaa4d1db7e05ac0818a2ac288"
+      "sha256": "2dd92f3754e921f232026a34f5cc7964462ea5a8c20fa033d1a7e6610bc69342"
     },
     {
       "path": "ios/HomePulse/HomePulse/WorkoutEngine.swift",
@@ -586,7 +621,7 @@
     {
       "path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
       "source_path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
-      "sha256": "6f43e07f89dcfb3071f88bdc8145f589531405f9dfcffddb34242e63d9cec3f8"
+      "sha256": "a0937aa7d555d41a8e20b9511a3565085eb06773851efd98be22da4f438c0de8"
     },
     {
       "path": "ios/HomePulse/HomePulseUITests/HomePulseUITests.swift",
@@ -601,7 +636,7 @@
     {
       "path": "ios/HomePulse/README.md",
       "source_path": "ios/HomePulse/README.md",
-      "sha256": "5d33dd0077f55ff41490bf3708644848d729aa20414b2aae86f71da67384b744"
+      "sha256": "d3df3259a158a8728e874a7198ccb7bda7184de0e199497ba4a99069c46d9c75"
     },
     {
       "path": "ios/HomePulse/copy_private_model.py",
