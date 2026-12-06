@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/rickyb82/FamilOS",
   "branch": "codex/allenamento",
-  "revision": "3183f8f4eb0a92cbe60b1d37e8c438db9150857e",
+  "revision": "30886d2e8894b312822ec4293f85062e614f1e5e",
   "files": [
     {
       "path": "android/HomePulse/.gitignore",
@@ -576,7 +576,7 @@
     {
       "path": "ios/HomePulse/HomePulse/Info.plist",
       "source_path": "ios/HomePulse/HomePulse/Info.plist",
-      "sha256": "5031831ff3813d317662837e5193bcf9c56d5a0ecc0611b511343bbe4f5d1676"
+      "sha256": "3addfaabf53c9949359b26b825a5898799a29e024ebfda93e7c967f43bb6a376"
     },
     {
       "path": "ios/HomePulse/HomePulse/Models.swift",
@@ -611,7 +611,7 @@
     {
       "path": "ios/HomePulse/HomePulse/RingBridge.swift",
       "source_path": "ios/HomePulse/HomePulse/RingBridge.swift",
-      "sha256": "839c989a6a4b8de89eba151a3e8baf99afc3415d1901d776864ab6a5dbb6aa9b"
+      "sha256": "c3a6f3137ffe089822f8e3c2ee322685ad1c6973b01440a8067713291f0d9bcc"
     },
     {
       "path": "ios/HomePulse/HomePulse/SessionReconciliation.swift",
@@ -621,7 +621,7 @@
     {
       "path": "ios/HomePulse/HomePulse/Views.swift",
       "source_path": "ios/HomePulse/HomePulse/Views.swift",
-      "sha256": "f3c7b4e15e753957a578ae1456307fe9e47fd16037fa0adfae678a4c061842b4"
+      "sha256": "eff603ebc63f4329f1a07fa58b7151be1e1ffea1ebbb925ebaec4813a2ab3b55"
     },
     {
       "path": "ios/HomePulse/HomePulse/WellnessAPI.swift",
@@ -651,7 +651,7 @@
     {
       "path": "ios/HomePulse/README.md",
       "source_path": "ios/HomePulse/README.md",
-      "sha256": "ee6df8538ae726f9de306429f8fdd8df2d52744a52f13631b2b5611cabb1f873"
+      "sha256": "0ed165e0c4c7917041cfcb2268ccf3def4d7b4eab62a7c23088f072522838c0c"
     },
     {
       "path": "ios/HomePulse/copy_private_model.py",
