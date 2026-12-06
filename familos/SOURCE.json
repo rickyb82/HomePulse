@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/rickyb82/FamilOS",
   "branch": "codex/allenamento",
-  "revision": "f648d6ab29b3830a0985b040dee8af8a7df8e3de",
+  "revision": "894051c1846907fe5143e7980c869cf5f1d3f06e",
   "files": [
     {
       "path": "android/HomePulse/.gitignore",
@@ -231,7 +231,7 @@
     {
       "path": "familos/backend/app/services/homepulse/store.py",
       "source_path": "backend/app/services/homepulse/store.py",
-      "sha256": "54a4fe65bfd4da0587b0db3d0c30bf8e15f7279670ea5ad267d60aece998a6d9"
+      "sha256": "0e176e8485be7fda3666d9eba3910d8b7c14c48257e11b8620fb1b3c4f65f2ad"
     },
     {
       "path": "familos/backend/app/services/homepulse/temperature.py",
@@ -271,7 +271,7 @@
     {
       "path": "familos/backend/tests/test_wellness_daily.py",
       "source_path": "backend/tests/test_wellness_daily.py",
-      "sha256": "101495783b65fdd04386a49176fbdb1af110fd349cd48bdb6beb0e3b1a720f28"
+      "sha256": "e94d2bde263615406d5f3aee42cf89258e7ca778576aea48049175e00dc85a82"
     },
     {
       "path": "familos/backend/tests/test_wellness_diary.py",
@@ -441,7 +441,7 @@
     {
       "path": "familos/frontend/src/lib/wellness.ts",
       "source_path": "frontend/src/lib/wellness.ts",
-      "sha256": "d92d430a723d5e616e6c7b3a27bba66fb2e1863b01f1a86f6ce5ebc51488abe4"
+      "sha256": "39c18b68ae279d95c66f94a3f4c798bdab8fccdf3c1fa10c690c1562dd8f5015"
     },
     {
       "path": "familos/frontend/src/pages/NutritionPanel.css",
@@ -466,7 +466,7 @@
     {
       "path": "familos/frontend/src/pages/Wellness.tsx",
       "source_path": "frontend/src/pages/Wellness.tsx",
-      "sha256": "1f01b53af93210038ae7441cc4b395e10c49ad6bf8ef356baed7d4ecf49cb888"
+      "sha256": "0504c074fa213b9fc7553d4d03d640cec8b8a2b3a55bf8f91a6464a9d6cd8541"
     },
     {
       "path": "familos/frontend/src/pages/WellnessCharts.tsx",
@@ -496,7 +496,7 @@
     {
       "path": "familos/frontend/tests/wellness-page.test.tsx",
       "source_path": "frontend/tests/wellness-page.test.tsx",
-      "sha256": "20bdcefe9a805778e812594738aacc9afeb7dcb007ae14bd3033cf04ff4c48f8"
+      "sha256": "b5b5f98ae56acf49039b54ce30be5cfbd959814a15b94ab790fcb8a71b396fe2"
     },
     {
       "path": "familos/frontend/tests/wellness-performance.test.tsx",
@@ -576,7 +576,7 @@
     {
       "path": "ios/HomePulse/HomePulse/Info.plist",
       "source_path": "ios/HomePulse/HomePulse/Info.plist",
-      "sha256": "b8748b3bf2f3cac35788d60bb2238ef1fe32f56491d99b845f18695d30e30184"
+      "sha256": "790f22177391c52cc43b4e2e0c146ca76697e4fb64356f8cf82590fb8c4b33dc"
     },
     {
       "path": "ios/HomePulse/HomePulse/Models.swift",
@@ -621,7 +621,7 @@
     {
       "path": "ios/HomePulse/HomePulse/Views.swift",
       "source_path": "ios/HomePulse/HomePulse/Views.swift",
-      "sha256": "eff603ebc63f4329f1a07fa58b7151be1e1ffea1ebbb925ebaec4813a2ab3b55"
+      "sha256": "9b2427f480e1aa2077077e30d2a96909715e6129a7ec0a9f161b2ea57db95833"
     },
     {
       "path": "ios/HomePulse/HomePulse/WellnessAPI.swift",
@@ -636,7 +636,7 @@
     {
       "path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
       "source_path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
-      "sha256": "5da4909ee998032f1dea6d4e4c33e729ff6874cac5865b0dcfed499bf2dec00e"
+      "sha256": "23e3bbd89127903dedffe5ba07dd285c92b4316d21c9092d9999c6ae0fb32500"
     },
     {
       "path": "ios/HomePulse/HomePulseUITests/HomePulseUITests.swift",
@@ -651,7 +651,7 @@
     {
       "path": "ios/HomePulse/README.md",
       "source_path": "ios/HomePulse/README.md",
-      "sha256": "6e44ec43d10993c1b3bcba72570a3eafe4fd36a567e42bbad8afca726089d97d"
+      "sha256": "f82549138f470f572c5636e599e0c6d95c718a4b304edef03b94cd5e0503913a"
     },
     {
       "path": "ios/HomePulse/copy_private_model.py",
