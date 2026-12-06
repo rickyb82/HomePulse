@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/rickyb82/FamilOS",
   "branch": "codex/allenamento",
-  "revision": "30886d2e8894b312822ec4293f85062e614f1e5e",
+  "revision": "f648d6ab29b3830a0985b040dee8af8a7df8e3de",
   "files": [
     {
       "path": "android/HomePulse/.gitignore",
@@ -576,12 +576,12 @@
     {
       "path": "ios/HomePulse/HomePulse/Info.plist",
       "source_path": "ios/HomePulse/HomePulse/Info.plist",
-      "sha256": "3addfaabf53c9949359b26b825a5898799a29e024ebfda93e7c967f43bb6a376"
+      "sha256": "b8748b3bf2f3cac35788d60bb2238ef1fe32f56491d99b845f18695d30e30184"
     },
     {
       "path": "ios/HomePulse/HomePulse/Models.swift",
       "source_path": "ios/HomePulse/HomePulse/Models.swift",
-      "sha256": "af0d3fb1a139a298be50b4781361a79ee8c5dfa1bc9e524077fc5f191ff9cf53"
+      "sha256": "d3196da1192246a33fd361a4a5ca5f66ec08cbcb8bfc756c161b02f55abf25ac"
     },
     {
       "path": "ios/HomePulse/HomePulse/OuraProtocol.swift",
@@ -611,7 +611,7 @@
     {
       "path": "ios/HomePulse/HomePulse/RingBridge.swift",
       "source_path": "ios/HomePulse/HomePulse/RingBridge.swift",
-      "sha256": "c3a6f3137ffe089822f8e3c2ee322685ad1c6973b01440a8067713291f0d9bcc"
+      "sha256": "fe0da246153d27789bf098be39a4b5bcceb33ce179dc93fe7b26ac6a760796f0"
     },
     {
       "path": "ios/HomePulse/HomePulse/SessionReconciliation.swift",
@@ -636,7 +636,7 @@
     {
       "path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
       "source_path": "ios/HomePulse/HomePulseTests/HomePulseTests.swift",
-      "sha256": "977e958a34b17470e5ac06abeb6006b801fc24f2ae0b744fa2a238d0d6c39cc4"
+      "sha256": "5da4909ee998032f1dea6d4e4c33e729ff6874cac5865b0dcfed499bf2dec00e"
     },
     {
       "path": "ios/HomePulse/HomePulseUITests/HomePulseUITests.swift",
@@ -651,7 +651,7 @@
     {
       "path": "ios/HomePulse/README.md",
       "source_path": "ios/HomePulse/README.md",
-      "sha256": "0ed165e0c4c7917041cfcb2268ccf3def4d7b4eab62a7c23088f072522838c0c"
+      "sha256": "6e44ec43d10993c1b3bcba72570a3eafe4fd36a567e42bbad8afca726089d97d"
     },
     {
       "path": "ios/HomePulse/copy_private_model.py",
